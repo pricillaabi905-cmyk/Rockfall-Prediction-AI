@@ -1,0 +1,4 @@
+timestamp,zone,risk_level,direction,size,roundness,speed
+2026-07-06 19:45:52,North,1,Rolling West,20,0.6503078118741,13.82
+2026-07-06 19:45:53,West,1,Rolling East,26,0.603887049856251,100.29
+2026-07-06 19:46:13,North,2,Rolling West,42,0.6295288145793018,15.36
